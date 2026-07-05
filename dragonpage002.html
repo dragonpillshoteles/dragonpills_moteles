@@ -1,0 +1,289 @@
+html_content = """
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Manual de Estructura y Contenido - Dragon Pills B2B</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 20mm 15mm;
+            @bottom-right {
+                content: counter(page);
+                font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+                font-size: 9pt;
+                color: #64748b;
+            }
+            @bottom-left {
+                content: "Dragon Pills B2B - Manual de Configuración Wix";
+                font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+                font-size: 9pt;
+                color: #64748b;
+            }
+        }
+        
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            color: #1e293b;
+            background-color: #ffffff;
+            line-height: 1.6;
+            font-size: 10.5pt;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header-banner {
+            background-color: #0d224a;
+            color: #ffffff;
+            margin: -20mm -15mm 20px -15mm;
+            padding: 30px 15mm;
+            border-bottom: 5px solid #e60000;
+        }
+
+        .header-banner h1 {
+            font-size: 22pt;
+            margin: 0 0 5px 0;
+            font-weight: bold;
+            letter-spacing: -0.5px;
+        }
+
+        .header-banner p {
+            font-size: 11pt;
+            margin: 0;
+            color: #93c5fd;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            font-size: 15pt;
+            color: #0d224a;
+            border-left: 4px solid #e60000;
+            padding-left: 10px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            page-break-after: avoid;
+        }
+
+        h3 {
+            font-size: 12pt;
+            color: #1e293b;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            page-break-after: avoid;
+        }
+
+        p {
+            margin-top: 0;
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+
+        .palette-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        .palette-table td {
+            padding: 12px;
+            border: 1px solid #e2e8f0;
+            font-size: 10pt;
+        }
+
+        .color-box {
+            width: 40px;
+            height: 25px;
+            display: block;
+            border-radius: 4px;
+            border: 1px solid #cbd5e1;
+        }
+
+        .section-box {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+        }
+
+        .copy-block {
+            background-color: #ffffff;
+            border-left: 3px solid #64748b;
+            padding: 10px 15px;
+            margin: 10px 0;
+            font-style: italic;
+            color: #334155;
+        }
+
+        .bullet-list {
+            margin-top: 0;
+            margin-bottom: 12px;
+            padding-left: 20px;
+        }
+
+        .bullet-list li {
+            margin-bottom: 6px;
+        }
+
+        .prompt-box {
+            background-color: #f1f5f9;
+            border: 1px dashed #cbd5e1;
+            padding: 12px;
+            border-radius: 6px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 9.5pt;
+            color: #0f172a;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-banner">
+        <h1>DRAGON PILLS B2B</h1>
+        <p>Plano de Estructura, Copywriting y Guía de Configuración para Wix</p>
+    </div>
+
+    <p>Este documento contiene el plano arquitectónico de información, los textos de venta definitivos y las especificaciones visuales necesarias para clonar de forma exacta la landing page de alto impacto de <strong>Dragon Pills B2B</strong> utilizando el editor tradicional o la Inteligencia Artificial de Wix.</p>
+
+    <h2>1. Configuración de Marca e Identidad Visual (Estilo Seductor & Dark)</h2>
+    <p>Para lograr la atmósfera premium, exclusiva y de alta conversión alineada con los materiales visuales y el enfoque de moteles/hoteles de paso, configure los siguientes parámetros en los estilos globales de Wix:</p>
+    
+    <table class="palette-table">
+        <thead>
+            <tr style="background-color: #f1f5f9;">
+                <th style="padding: 10px; border: 1px solid #e2e8f0; text-align: left; font-size: 10pt;">Rol del Color</th>
+                <th style="padding: 10px; border: 1px solid #e2e8f0; text-align: left; font-size: 10pt;">Código HEX</th>
+                <th style="padding: 10px; border: 1px solid #e2e8f0; text-align: left; font-size: 10pt;">Muestra</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Fondo Principal Oscuro (Modo Noche)</strong></td>
+                <td><code>#05080f</code></td>
+                <td><span class="color-box" style="background-color: #05080f;"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Fondo Secundario de Bloques / Tarjetas</strong></td>
+                <td><code>#0a0f1d</code></td>
+                <td><span class="color-box" style="background-color: #0a0f1d;"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Color de Acento / Llamados a la Acción (CTA)</strong></td>
+                <td><code>#e60000</code> (Rojo Neón / Pasión)</td>
+                <td><span class="color-box" style="background-color: #e60000;"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Color de Soporte Institucional</strong></td>
+                <td><code>#0d224a</code> (Azul Midnight Profundo)</td>
+                <td><span class="color-box" style="background-color: #0d224a;"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Texto Principal</strong></td>
+                <td><code>#e2e8f0</code> (Gris Claro de alta legibilidad)</td>
+                <td><span class="color-box" style="background-color: #e2e8f0;"></span></td>
+            </tr>
+        </tbody>
+    </table>
+    <p><strong>Tipografía recomendada en Wix:</strong> Inter, Montserrat o Roboto. Use variantes en negrita (Bold/Extrabold) para encabezados principales y fuentes limpias (Regular) para textos descriptivos.</p>
+
+    <h2>2. Estructura de Secciones y Contenido Exacto (Copywriting)</h2>
+
+    <div class="section-box">
+        <h3>Bloque 1: Sección Hero (Primer Impacto)</h3>
+        <p><strong>Instrucciones de diseño en Wix:</strong> Agregue una sección de ancho completo. Aplique una imagen de fondo con tonos azules sutiles de romance/parejas en la ventana y póngale una capa de superposición oscura (opacidad 85% negra) para garantizar el contraste del texto.</p>
+        <div class="copy-block">
+            <strong>Etiqueta flotante superior:</strong> PROGRAMA EXCLUSIVO PARA HOTELES Y MOTELES<br><br>
+            <strong>Título Principal (H1):</strong> Aumente los ingresos de su hotel sin invertir un solo peso.<br><br>
+            <strong>Subtítulo (Párrafo):</strong> Transforme sus habitaciones en centros de ingresos extra. Le entregamos el producto a consignación total. Cero riesgo, cero letras chiquitas.<br><br>
+            <strong>Texto del Botón (CTA):</strong> Agendar Piloto de 15 Días (Vincular con enlace de WhatsApp).
+        </div>
+    </div>
+
+    <div class="section-box">
+        <h3>Bloque 2: ¿Quiénes Somos? (Validación Corporativa)</h3>
+        <p><strong>Instrucciones de diseño en Wix:</strong> Divida la sección en dos columnas (50/50). En la columna izquierda coloque el texto de confianza. En la derecha, arrastre un componente de imagen y suba la foto del moodboard rojo con siluetas.</p>
+        <div class="copy-block">
+            <strong>Título (H2):</strong> ¿Quiénes Somos?<br><br>
+            <strong>Texto de Párrafo:</strong> Somos la solución B2B definitiva para el sector hotelero. Entendemos que su prioridad es la satisfacción del huésped y la rentabilidad de cada habitación. Dragon Pills es una marca consolidada que ofrece un producto premium, legal y seguro, diseñado para generar ventas en el momento de mayor impulso de su cliente, operando bajo un modelo financiero que protege el flujo de caja de su empresa.
+        </div>
+    </div>
+
+    <div class="section-box">
+        <h3>Bloque 3: Propuesta Financiera y Escenarios Fijos</h3>
+        <p><strong>Instrucciones de diseño en Wix:</strong> Como la IA de Wix no renderiza gráficos dinámicos interactivos de JavaScript por defecto, use un elemento "Repetidor" o una "Tabla de Wix" con tres columnas fijas para mostrar los escenarios de ganancia clara:</p>
+        <div class="copy-block">
+            <strong>Título (H2):</strong> La Propuesta Financiera: Ganancia Pura<br>
+            <strong>Subtítulo:</strong> Precio de venta sugerido al huésped: $150 MXN | Costo del hotel: $100 MXN | Su utilidad neta: $50 MXN (33% de margen).<br><br>
+            <strong>Columna 1 (Escenario Conservador):</strong> 5 Habitaciones Activas<br>
+            - Venta estimada al mes: 40 piezas<br>
+            - Su Utilidad Mensual: <strong>$2,000 MXN</strong> libres.<br><br>
+            <strong>Columna 2 (Escenario Medio):</strong> 20 Habitaciones Activas<br>
+            - Venta estimada al mes: 160 piezas<br>
+            - Su Utilidad Mensual: <strong>$8,000 MXN</strong> libres.<br><br>
+            <strong>Columna 3 (Escenario Escala Completa):</strong> 50 Habitaciones Activas<br>
+            - Venta estimada al mes: 400 piezas<br>
+            - Su Utilidad Mensual: <strong>$20,000 MXN</strong> libres.
+        </div>
+    </div>
+
+    <div class="section-box">
+        <h3>Bloque 4: Integración en 3 Pasos Simples</h3>
+        <p><strong>Instrucciones de diseño en Wix:</strong> Use una tira horizontal dividida en 3 cajas decoradas con bordes de color rojo neón sutil.</p>
+        <div class="copy-block">
+            <strong>Paso 1: Montaje Sin Costo</strong><br>
+            Le entregamos 20 piezas y exhibidores de acrílico de lujo a consignación. Equipamos 5 de sus mejores habitaciones. Usted no paga facturas de arranque.<br><br>
+            <strong>Paso 2: Venta Segura</strong><br>
+            El huésped consume el producto en la privacidad de su cuarto y lo paga al hacer check-out. Su recepción retiene sus $50 MXN de ganancia al instante.<br><br>
+            <strong>Paso 3: Corte de Caja Libre</strong><br>
+            A los 15 días hacemos el corte. Solo nos liquida el producto consumido ($100 c/u). Si no hubo ventas, retiramos el stock completo sin penalizaciones.
+        </div>
+    </div>
+
+    <div class="section-box">
+        <h3>Bloque 5: Ficha Técnica (Ingredientes, Modo de Uso y Contraindicaciones)</h3>
+        <p><strong>Instrucciones de diseño en Wix:</strong> Utilice el elemento nativo de Wix llamado "Pestañas" (Tabs) o un "Acordeón" para estructurar esta información técnica de manera limpia.</p>
+        <div class="copy-block">
+            <strong>Pestaña 1: Ingredientes (Fórmula 100% Natural)</strong><br>
+            Mezcla patentada de extractos herbales premium: Extracto de Maca, Ginseng Panax, L-Arginina Base y Guaraná. Diseñado para evitar efectos secundarios como migrañas o taquicardias.<br><br>
+            <strong>Pestaña 2: Modo de Uso</strong><br>
+            Tomar 1 cápsula de 30 a 45 minutos antes de la actividad, acompañada con abundante agua. Efecto natural y prolongado.<br><br>
+            <strong>Pestaña 3: Seguridad y Aviso Legal Obligatorio</strong><br>
+            Uso exclusivo para mayores de 18 años. No recomendado para personas con problemas cardíacos graves o hipertensión no controlada. El consumo es responsabilidad de quien lo usa y lo recomienda.
+        </div>
+    </div>
+
+    <div class="section-box">
+        <h3>Bloque 6: Galería de Éxito y Testimonios</h3>
+        <p><strong>Instrucciones de diseño en Wix:</strong> Inserte una "Galería Pro Wix" en modo cuadrícula o collage. Use las imágenes cargadas de parejas con luz neón roja y azul de fondo, y añada cuadros de texto superpuestos con los testimonios B2B.</p>
+        <div class="copy-block">
+            <strong>Testimonio 1:</strong> "El ambiente que genera es único. Agotamos el stock del piloto en el primer fin de semana. El margen es excelente." — <em>Gerente Operativo, Autohotel</em><br><br>
+            <strong>Testimonio 2:</strong> "Cero quejas en recepción. A los clientes les gusta y a nosotros no nos cuesta nada tenerlo como ingreso pasivo." — <em>Dueño Administrador, Motel Boutique</em>
+        </div>
+    </div>
+
+    <div class="section-box">
+        <h3>Bloque 7: CTA de Cierre y Pie de Página Legal</h3>
+        <p><strong>Instrucciones de diseño en Wix:</strong> Sección de fondo negro con el logotipo circular del dragón de Dragon Pills en el centro.</p>
+        <div class="copy-block">
+            <strong>Título de cierre:</strong> Es momento de generar ganancias corporativas.<br>
+            <strong>Texto del Bono:</strong> ¡Bono de Acción Rápida! Agende su piloto hoy y reciba 2 piezas adicionales de regalo exclusivas para evaluación de la gerencia.<br>
+            <strong>Enlace del Botón:</strong> WhatsApp directo pre-llenado.<br><br>
+            <strong>Texto de Pie de Página Legal (Obligatorio COFEPRIS/Salud):</strong><br>
+            ESTE PRODUCTO ES UN SUPLEMENTO ALIMENTICIO, NO ES UN MEDICAMENTO.<br>
+            REGISTRO SANITARIO: 183300 10 2a2687<br>
+            Prohibida su venta a menores de edad. Teléfonos de atención: 55 35 69 99 01 / 55 2191 2094.
+        </div>
+    </div>
+
+    <h2>3. Prompts Listos para alimentar a la IA de Wix</h2>
+    <p>Si utiliza el creador de sitios por Inteligencia Artificial de Wix, copie y pegue textualmente las siguientes instrucciones para generar la base perfecta:</p>
+    
+    <div class="prompt-box">
+        "Crea una landing page B2B en modo oscuro con colores negro (#05080f), azul profundo (#0d224a) y acentos en rojo neón (#e60000). El sitio web es para una alianza comercial de un suplemento alimenticio premium llamado 'Dragon Pills' dirigido a dueños y gerentes de hoteles y moteles. El modelo es a consignación, lo que significa inversión inicial cero para el hotel. La estructura debe ser de una sola página y constar de las secciones: Hero con propuesta de valor, Quiénes Somos, Tabla de ganancias de 3 columnas, Proceso de 3 pasos de integración, Ficha técnica con pestañas de ingredientes y advertencias, Galería de fotos oscuras con luz neón y testimonios de gerentes, y un botón de llamada a acción llamativo para contactar por WhatsApp."
+    </div>
+
+</body>
+</html>
